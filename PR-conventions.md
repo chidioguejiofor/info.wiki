@@ -13,13 +13,3 @@ The title should have the format `#<story-id>-<description>`
 ```
 
 
-## Footer
-```
-[{status} #{story-id}]
-```
-
-{status} can be one of:
-- Finishes
-- Starts
-- Delivers
-
