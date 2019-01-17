@@ -11,3 +11,15 @@ The title should have the format `#<story-id>-<description>`
 #### Any new deployment instructions
 #### New environmental Variables?
 ```
+
+
+## Footer
+```
+[{status} #{story-id}]
+```
+
+{status} can be one of:
+- Finishes
+- Starts
+- Accepts
+
