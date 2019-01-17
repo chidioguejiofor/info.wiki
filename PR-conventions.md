@@ -1,5 +1,5 @@
 ## Title
-The title should have the format `#<story-id>-<description>`
+The title should have the format `#<story-id>: <description>`
 
 
 ## Body
