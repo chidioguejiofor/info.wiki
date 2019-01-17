@@ -21,5 +21,5 @@ The title should have the format `#<story-id>-<description>`
 {status} can be one of:
 - Finishes
 - Starts
-- Accepts
+- Delivers
 
